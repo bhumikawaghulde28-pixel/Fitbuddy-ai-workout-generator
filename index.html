@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitBuddy AI</title>
+</head>
+
+<body>
+
+<h2>FitBuddy - AI Fitness Planner</h2>
+
+<form action="/generate" method="post">
+
+Name:<br>
+<input type="text" name="name" required><br><br>
+
+Age:<br>
+<input type="number" name="age" required><br><br>
+
+Weight:<br>
+<input type="number" name="weight" required><br><br>
+
+Fitness Goal:<br>
+<select name="goal">
+<option>Weight Loss</option>
+<option>Muscle Gain</option>
+<option>General Fitness</option>
+</select>
+<br><br>
+
+Workout Intensity:<br>
+<select name="intensity">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+</select>
+<br><br>
+
+<button type="submit">Generate Plan</button>
+
+</form>
+
+</body>
+</html>
